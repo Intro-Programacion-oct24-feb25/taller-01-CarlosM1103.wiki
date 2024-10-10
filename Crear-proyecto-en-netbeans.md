@@ -17,7 +17,12 @@ Los pasos para crear un proyecto en **NetBeans** es el siguiente:
 
 ## 5.Seleccionamos el proyecto "Java Application"
 ![image](https://github.com/user-attachments/assets/54414477-ba9b-435b-a10f-6758ec6c5f4a)
+
 ## 6. Damos un click en el botón inferior "Next"
 ![image](https://github.com/user-attachments/assets/eba6e607-ce68-4079-a35b-7423a0a3a4be)
+## 7. Le ponemos un nombre al proyecto
+![image](https://github.com/user-attachments/assets/0a19872b-21bc-4979-bf8b-0dab23b592a9)
+## 8. Damos click en el botón "Finish"
+![image](https://github.com/user-attachments/assets/6f9af8ab-b533-49a6-9c35-23bf26b52f26)
 
 Formato markdown
