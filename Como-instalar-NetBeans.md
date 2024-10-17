@@ -3,5 +3,9 @@ Buscar en tu navegador de preferencia la palabra "NetBeans" y hacemos click en e
 
 En la parte superior de la página encontraremos un botón que dice "[Descargar](https://netbeans.apache.org/front/main/download/nb23)", donde daremos otro clic
 ![image](https://github.com/user-attachments/assets/0255b248-1922-489b-9304-a7571c6bc8b3)
-Hacemos clic en el siguiente [enlace](https://downloads.apache.org/netbeans/netbeans-installers/23/Apache-NetBeans-23-bin-windows-x64.exe.sha512)
+Hacemos clic en el siguiente [enlace](https://www.apache.org/dyn/closer.lua/netbeans/netbeans-installers/23/Apache-NetBeans-23-bin-windows-x64.exe)
 ![image](https://github.com/user-attachments/assets/0b434520-82b5-40da-88b1-548ea7b30830)
+Damos nuevamente otro click en el siguiente [enlace](https://dlcdn.apache.org/netbeans/netbeans-installers/23/Apache-NetBeans-23-bin-windows-x64.exe)
+![image](https://github.com/user-attachments/assets/25210153-e9f4-4052-9918-5c7f19a0584c)
+Clic en guardar y esperamos
+![image](https://github.com/user-attachments/assets/ae649a9f-38d2-42ef-9699-9d63af2ccec0)
