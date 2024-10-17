@@ -11,8 +11,7 @@ Damos en guardar y esperamos
 ![image](https://github.com/user-attachments/assets/5b62b805-b118-4dfd-8652-570611b36dd5)
 Extraemos el archivo
 ![image](https://github.com/user-attachments/assets/14f2ae1b-917e-4d26-8ca2-e75752fda7ed)
-
-
+Volvemos a la página de descargas 
 Hacemos clic en el siguiente [enlace](https://www.apache.org/dyn/closer.lua/netbeans/netbeans-installers/23/Apache-NetBeans-23-bin-windows-x64.exe)
 ![image](https://github.com/user-attachments/assets/0b434520-82b5-40da-88b1-548ea7b30830)
 Damos nuevamente otro click en el siguiente [enlace](https://dlcdn.apache.org/netbeans/netbeans-installers/23/Apache-NetBeans-23-bin-windows-x64.exe)
