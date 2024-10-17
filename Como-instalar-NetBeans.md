@@ -24,8 +24,8 @@ Clic en guardar y esperamos
 Damos clic en el botón "Next >", aceptamos los términos y damos de nuevo clic en el botón "Next >"
 ![image](https://github.com/user-attachments/assets/f0ba8a8d-deb7-4830-aa67-e83b9c204a32)
 Buscamos el archivo "JDK" y damos en el botón "install"
-![image](https://github.com/user-attachments/assets/5a562c7f-9236-43bf-a5a2-8fbe2acb5fb8)
+
 Y por último damos en el botón "finish"
-![image](https://github.com/user-attachments/assets/14e55874-27b0-4e20-a15a-0b40d16937cd)
+
 
 
